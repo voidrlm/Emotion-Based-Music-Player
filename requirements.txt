@@ -1,2 +1,5 @@
-numpy==1.15.4
-opencv-python==3.4.3.18
+deepface>=0.0.93
+tf-keras
+opencv-python>=4.8
+numpy
+pygame>=2.5

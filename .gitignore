@@ -1,2 +1,7 @@
-﻿deepface_env
-music_db
+﻿deepface_env/
+.venv/
+venv/
+music_db/
+__pycache__/
+*.pyc
+.DS_Store
